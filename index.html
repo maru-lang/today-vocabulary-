@@ -132,7 +132,14 @@
         }
 
         .match-row, .chain-row, .scramble-row, .detective-row {
-            margin-bottom: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .example-sentence {
+            color: #666;
+            font-size: 0.9em;
+            margin-left: 28px;
+            display: block;
         }
 
         .dialogue-speaker {
@@ -155,17 +162,41 @@
     <!-- EXERCISE 1 -->
     <div class="exercise-card" id="ex1">
         <h3>Exercise 1: Vocabulary Matching</h3>
-        <p>Match the letter of the correct vocabulary word to its definition.</p>
+        <p>Match the letter of the correct vocabulary word to its definition. Read the example sentence to help you decide!</p>
         <p><strong>A.</strong> stray &nbsp; <strong>B.</strong> innocent &nbsp; <strong>C.</strong> pleased &nbsp; <strong>D.</strong> promise &nbsp; <strong>E.</strong> reply &nbsp; <strong>F.</strong> hunt &nbsp; <strong>G.</strong> trick &nbsp; <strong>H.</strong> scary</p>
         
-        <div class="match-row">1. <select data-answer="E"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> To answer someone.</div>
-        <div class="match-row">2. <select data-answer="A"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> An animal without a home.</div>
-        <div class="match-row">3. <select data-answer="D"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> A statement that you will definitely do something.</div>
-        <div class="match-row">4. <select data-answer="H"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> Frightening or causing fear.</div>
-        <div class="match-row">5. <select data-answer="C"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> Happy or satisfied.</div>
-        <div class="match-row">6. <select data-answer="F"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> To chase and catch animals.</div>
-        <div class="match-row">7. <select data-answer="B"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> Not guilty; harmless.</div>
-        <div class="match-row">8. <select data-answer="G"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> An action meant to deceive or fool someone.</div>
+        <div class="match-row">
+            1. <select data-answer="E"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> To answer someone.
+            <span class="example-sentence"><em>Example: I sent my friend a letter and waited eagerly for his ________.</em></span>
+        </div>
+        <div class="match-row">
+            2. <select data-answer="A"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> An animal without a home.
+            <span class="example-sentence"><em>Example: The poor little dog had no collar and looked like a hungry ________.</em></span>
+        </div>
+        <div class="match-row">
+            3. <select data-answer="D"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> A statement that you will definitely do something.
+            <span class="example-sentence"><em>Example: You must make a ________ that you will keep my secret safe.</em></span>
+        </div>
+        <div class="match-row">
+            4. <select data-answer="H"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> Frightening or causing fear.
+            <span class="example-sentence"><em>Example: The dark, abandoned castle looked very ________ at midnight.</em></span>
+        </div>
+        <div class="match-row">
+            5. <select data-answer="C"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> Happy or satisfied.
+            <span class="example-sentence"><em>Example: The teacher smiled because she was very ________ with my test score.</em></span>
+        </div>
+        <div class="match-row">
+            6. <select data-answer="F"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> To chase and catch animals.
+            <span class="example-sentence"><em>Example: The owl flew silently through the trees to ________ for mice.</em></span>
+        </div>
+        <div class="match-row">
+            7. <select data-answer="B"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> Not guilty; harmless.
+            <span class="example-sentence"><em>Example: The baby had an ________ face and meant no harm to anyone.</em></span>
+        </div>
+        <div class="match-row">
+            8. <select data-answer="G"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select> An action meant to deceive or fool someone.
+            <span class="example-sentence"><em>Example: The clever magician played a ________ to make the coin disappear.</em></span>
+        </div>
         
         <div class="btn-group">
             <button onclick="checkAnswers('ex1')">Check Answers</button>
