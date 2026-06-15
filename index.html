@@ -207,23 +207,27 @@
     <!-- EXERCISE 2 -->
     <div class="exercise-card" id="ex2">
         <h3>Exercise 2: Sentence Building</h3>
-        <p>Put the scrambled words in the correct order to build a sentence using our vocabulary. Type the complete sentence in the box below each prompt. <em>(Do not include punctuation marks like periods in your answer!)</em></p>
+        <p>Put the scrambled words in the correct order to build a core phrase from our story. Type the complete phrase in the box below each prompt. <em>(Do not include punctuation marks like periods in your answer!)</em></p>
         
         <div class="chain-row">
-            1. [ stray / an / Clara / innocent / found ]<br>
-            <input type="text" class="long-input" data-answer="clara found an innocent stray" placeholder="Type sentence here...">
+            1. [ found / small / Clara / kitten / a / innocent / stray ]<br>
+            <input type="text" class="long-input" data-answer="clara found a small innocent stray kitten" placeholder="Type sentence here...">
         </div>
         <div class="chain-row">
-            2. [ reply / Elias / scary / gave / a ]<br>
-            <input type="text" class="long-input" data-answer="elias gave a scary reply" placeholder="Type sentence here...">
+            2. [ pet / a / it / keep / as / asked / she / to ]<br>
+            <input type="text" class="long-input" data-answer="she asked to keep it as a pet" placeholder="Type sentence here...">
         </div>
         <div class="chain-row">
-            3. [ to / promise / pet / she / the / made / a / protect ]<br>
-            <input type="text" class="long-input" data-answer="she made a promise to protect the pet" placeholder="Type sentence here...">
+            3. [ quick / reply / gave / Elias / a ]<br>
+            <input type="text" class="long-input" data-answer="elias gave a quick reply" placeholder="Type sentence here...">
         </div>
         <div class="chain-row">
-            4. [ lot / mice / to / hunt / are / of / there / a ]<br>
-            <input type="text" class="long-input" data-answer="there are a lot of mice to hunt" placeholder="Type sentence here...">
+            4. [ hunt / made / Clara / promise / that / kitten / a / would / the ]<br>
+            <input type="text" class="long-input" data-answer="clara made a promise that the kitten would hunt" placeholder="Type sentence here...">
+        </div>
+        <div class="chain-row">
+            5. [ idea / the / by / Elias / pleased / was ]<br>
+            <input type="text" class="long-input" data-answer="elias was pleased by the idea" placeholder="Type sentence here...">
         </div>
         
         <div class="btn-group">
@@ -234,7 +238,24 @@
 
     <!-- EXERCISE 3 -->
     <div class="exercise-card" id="ex3">
-        <h3>Exercise 3: The Chain Story</h3>
+        <h3>Exercise 3: Paragraph Building</h3>
+        <p>Number the scrambled sentences (1-5) so they tell a logical story about Elias, Clara, and the kitten. <em>(Hint: Look for the phrases you just built in Exercise 2!)</em></p>
+        
+        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="3"> Elias was angry and gave a quick reply that he would not spend his silver on animals.</div>
+        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="5"> Pleased by the idea of protecting his grain for free, Elias allowed the kitten to stay.</div>
+        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="1"> Clara found a small, innocent stray kitten near the town square.</div>
+        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="2"> She brought it home and asked Elias if she could keep it as a pet.</div>
+        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="4"> However, Clara made a promise that the kitten would hunt mice and actually save them money.</div>
+
+        <div class="btn-group">
+            <button onclick="checkAnswers('ex3')">Check Answers</button>
+            <button class="btn-show" onclick="showAnswers('ex3')">Show Answers</button>
+        </div>
+    </div>
+
+    <!-- EXERCISE 4 -->
+    <div class="exercise-card" id="ex4">
+        <h3>Exercise 4: The Chain Story</h3>
         <p>Complete the story using the vocabulary words from the word bank below. Notice how the end of one sentence connects to the beginning of the next!</p>
         
         <div class="vocab-list local-vocab">
@@ -251,23 +272,6 @@
         <div class="chain-row">8. A home with mice would give the kitten plenty to <input type="text" data-answer="hunt">, Clara argued.</div>
         <div class="chain-row">9. Clara argued for a long <input type="text" data-answer="moment">, begging him to let it stay.</div>
         <div class="chain-row">10. To stay, Elias finally made a <input type="text" data-answer="promise"> that the kitten would only drink from the <input type="text" data-answer="well"> and cost him nothing, saving a <input type="text" data-answer="lot"> of money.</div>
-
-        <div class="btn-group">
-            <button onclick="checkAnswers('ex3')">Check Answers</button>
-            <button class="btn-show" onclick="showAnswers('ex3')">Show Answers</button>
-        </div>
-    </div>
-
-    <!-- EXERCISE 4 -->
-    <div class="exercise-card" id="ex4">
-        <h3>Exercise 4: Paragraph Building</h3>
-        <p>Number the scrambled sentences (1-5) so they tell a logical story about Elias, Clara, and the kitten.</p>
-        
-        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="3"> Elias was angry and gave a quick reply that he would not spend his silver on animals.</div>
-        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="5"> Pleased by the idea of protecting his grain for free, Elias allowed the kitten to stay.</div>
-        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="1"> Clara found a small, innocent stray kitten near the town square.</div>
-        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="2"> She brought it home and asked Elias if she could keep it as a pet.</div>
-        <div class="scramble-row"><input type="number" min="1" max="5" data-answer="4"> However, Clara made a promise that the kitten would hunt mice and actually save them money.</div>
 
         <div class="btn-group">
             <button onclick="checkAnswers('ex4')">Check Answers</button>
